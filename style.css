@@ -130,6 +130,7 @@ header{
 }
 .main3{
     padding: 100px 0px;
+    padding-bottom: 20px;
 }
 .tx1{
     font-size: 36px;
@@ -148,6 +149,39 @@ header{
 }
 .tqq1{
     display: none;
+}
+.tx3{
+    font-size: 36px;
+    font-weight: 700;
+    width: 1050px;
+    text-align: center;
+}
+.pr3{
+    font-size: 20px;
+    font-weight: 400;
+    color: #6D698C;
+    width: 750px;
+}
+.dv2{
+    width: 370px;
+    text-align: center;
+}
+.pr4{
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.prr{
+    margin-top: 45px;
+}
+.pp1{
+    font-size: 18px;
+    font-weight: 400;
+}
+.main4{
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 
@@ -204,10 +238,11 @@ header{
         margin-top: 15px;
     }
     .tx1{
-        width: 90%;
-        font-size: 28px;
+        width: 95%;
+        font-size: 25px;
+        margin-bottom: 10px;
     }
-    .ims2{
+    .ims2, .pr3{
         width: 95%;
     }
     .boxs1, .bx3{
@@ -218,5 +253,26 @@ header{
     }
     .tqq1{
         display: block;
+    }
+    .tx3{
+        width: 95%;
+        font-size: 24px;
+        margin-top: 40px;
+    }
+    .pr3{
+        font-size: 18px;
+    }
+    .ims3{
+        width: 100px;
+    }
+    .dv2{
+        width: 180px;
+        
+    }
+    .main4{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 16px;
+        align-items: center;
     }
 }
