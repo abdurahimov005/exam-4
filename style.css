@@ -123,6 +123,32 @@ header{
     color: white;
     display: none;
 }
+.bx2{
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px 20px;
+}
+.main3{
+    padding: 100px 0px;
+}
+.tx1{
+    font-size: 36px;
+    font-weight: 700;
+    width: 780px;
+}
+.dv{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.tx2{
+    font-size: 20px;
+    font-weight: 400;
+    color: #2D2D2D;
+}
+.tqq1{
+    display: none;
+}
 
 
 
@@ -145,7 +171,7 @@ header{
     .tx{
         font-size: 30px;
     }
-    .main2, .boxs{
+    .main2, .boxs, .main3{
         width: 95%;
         flex-direction: column;
         text-align: center;
@@ -176,5 +202,21 @@ header{
     .bx1{
         width: 325px;
         margin-top: 15px;
+    }
+    .tx1{
+        width: 90%;
+        font-size: 28px;
+    }
+    .ims2{
+        width: 95%;
+    }
+    .boxs1, .bx3{
+        flex-direction: column;
+    }
+    .tqq{
+        display: none;
+    }
+    .tqq1{
+        display: block;
     }
 }
