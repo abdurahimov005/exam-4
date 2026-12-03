@@ -183,9 +183,74 @@ header{
     flex-wrap: wrap;
     gap: 20px;
 }
+.main5{
+    padding: 100px 0px;
+}
+.ims4{
+    width: 600px;
+}
+.tx4{
+    font-size: 32px;
+    font-weight: 700;
+}
+.pr5{
+    font-size: 16px;
+    font-weight: 700;
+    color: #2D2D2D;
+}
+.prr1{
+    width: 420px;
 
-
-
+}
+.back2{
+    background-color: #7967FF;
+}
+.main6{
+    padding-top: 100px;
+    color: white;
+}
+.tx5{
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+}
+.sp{
+    color: #FFCF3C;
+}
+.pr6{
+    font-size: 24px;
+    font-weight: 400;
+}
+.box2{
+    display: flex;
+    gap: 50px;
+}
+.int2{
+    width: 200px;
+    border-radius: 15px 50px 15px 50px;
+    padding: 18px 30px;
+}
+.pr7{
+    font-size: 14px;
+    font-weight: 400;
+}
+.www{
+    margin-left: 12px;
+}
+.btn3{
+    width: 250px;
+    border-radius: 15px 50px 15px 50px;
+    padding: 18px 30px;
+    color: white;
+    background-color: #2DBC7C;
+}
+.dsp1{
+    display: inline;
+    width: 270px;
+}
+.dsp2{
+    display: none;
+}
 
 
 
@@ -227,14 +292,14 @@ header{
     }
     
     .ims{
-        width: 350px;
+        width: 95%;
         margin-top: 45px;
     }
     .pr1{
         width: 95%;
     }
     .bx1{
-        width: 325px;
+        width: 90%;
         margin-top: 15px;
     }
     .tx1{
@@ -245,8 +310,11 @@ header{
     .ims2, .pr3{
         width: 95%;
     }
-    .boxs1, .bx3{
+    .boxs1, .bx3, .boxs2, .main5, .qt1, .main6, .box2{
         flex-direction: column;
+    }
+    .bx3{
+        margin-top: -70px;
     }
     .tqq{
         display: none;
@@ -275,4 +343,68 @@ header{
         gap: 40px 16px;
         align-items: center;
     }
+    .ims4{
+        width: 95%;
+    }
+    .prr1{
+        display: none;
+    }
+    
+    .tx4{
+        font-size: 26px;
+        text-align: center;
+        width: 95%;
+    }
+    .main5{
+        text-align: center;
+        width: 95%;
+    }
+    .zz{
+        font-size: 16px;
+    }
+    .boxs2{
+        gap: 5px;
+        text-align: left;
+        padding-left: 10px;
+    }
+    .tx5{
+        font-size: 24px;
+        width: 95%;
+        text-align: center;
+    }
+    .imqw, .dsp1{
+        display: none;
+    }
+    .dsp2{
+        display: block;
+        padding-bottom: 30px;
+        margin-left: 10px;
+    }
+    .pr7{
+        color: #D5D0FF;
+    }
+    .int2{
+        width: 80%;
+    }
+    .box2{
+        width: 95%;
+        padding-left: 10px;
+        gap: 20px;
+        margin-top: -10px;
+    }
+    .main6{
+        padding-top: 40px;
+    }
+    .pr6{
+        font-size: 18px;
+        text-align: center;
+    }
+    .btn3{
+        width: 96%;
+    }
+    
+
+
+
+
 }
