@@ -357,6 +357,16 @@ header{
     font-weight: 700;
     color: #2D2D2D;
 }
+.back3{
+    background-color: #EF6A62;
+}
+.clr3{
+    background-color: #FFCF3C;
+    color: black;
+}
+.back4{
+    background-color: #6D698C;
+}
 
 
 
@@ -473,7 +483,7 @@ header{
     }
     .tx5{
         font-size: 24px;
-        width: 95%;
+        width: 90%;
         text-align: center;
     }
     .imqw, .dsp1{
