@@ -251,6 +251,40 @@ header{
 .dsp2{
     display: none;
 }
+.qtt{
+    width: 210px;
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+.main7{
+    padding: 100px 0px;
+}
+.tx6{
+    font-size: 36px;
+    font-weight: 700;
+    width: 830px;
+    text-align: center;
+}
+.tal{
+    display: flex;
+    justify-content: center;
+}
+.pr8{
+    font-size: 20px;
+    font-weight: 400;
+    color: #6D698C;
+    width: 620px;
+    text-align: center;
+}
+.pr9{
+    font-size: 16px;
+    font-weight: 400;
+    color: #2D2D2D;
+    text-align: left;
+}
+
 
 
 
@@ -401,6 +435,17 @@ header{
     }
     .btn3{
         width: 96%;
+    }
+    .tx6{
+        width: 95%;
+        font-size: 22px;
+    }
+    .pr8{
+        font-size: 18px;
+        width: 95%;
+    }
+    .main7{
+        padding: 50px 0px;
     }
     
 
