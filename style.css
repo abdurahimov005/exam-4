@@ -284,6 +284,19 @@ header{
     color: #2D2D2D;
     text-align: left;
 }
+.qut{
+    margin-top: 50px;
+}
+.clr{
+    background-color: #EF584E;
+}
+.prg1{
+    font-size: 16px;
+    font-weight: 400;
+    color: #6D698C;
+    width: 600px;
+    text-align: center;
+}
 
 
 
@@ -446,6 +459,19 @@ header{
     }
     .main7{
         padding: 50px 0px;
+    }
+    .prg1{
+        font-size: 14px;
+        width: 95%;
+    }
+    .qut{
+        flex-direction: column;
+        gap: 20px;
+        width: 95%;
+        margin-left: 10px;
+    }
+    .qtt{
+        width: 85%;
     }
     
 
